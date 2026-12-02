@@ -20,3 +20,7 @@ Gałąź: feature/recipe-website-v2. Nie scalać bez akceptacji właściciela.
 6. Starszy przepis bez liczby porcji: brak wymyślonej wartości.
 7. Brak zdjęcia: placeholder, bez pobierania grafiki z zewnętrznych domen.
 8. Publikacja następnej notatki w odpowiednim katalogu: automatyczne pojawienie się w katalogu.
+
+## Tryb gotowania
+
+Przełącznik na stronie przepisu domyślnie wyłączony. Screen Wake Lock API wymaga HTTPS i wspieranej przeglądarki. Po ukryciu karty blokada jest zwalniana; po powrocie przy włączonym trybie ponawiana. Opuszczenie strony wyłącza tryb. Stan informuje o faktycznej blokadzie, odmowie i zwolnieniu przez system. Nie zapisujemy wyboru w localStorage, nie stosujemy sztucznego odtwarzania multimediów. Testy automatyczne obejmują aktywację, zwalnianie, powrót, odmowę i opóźnioną odpowiedź. Ręcznie sprawdzić na telefonie po czasie normalnego wygaszania.

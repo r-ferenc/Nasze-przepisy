@@ -72,3 +72,18 @@ body.recipe-site{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 s
 @media(max-width:850px){.recipe-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media(max-width:500px){.recipe-shell{padding:20px 14px 36px}.recipe-nav-inner{padding:12px 14px}.recipe-nav-actions{gap:10px}.recipe-nav-actions a{display:none}.recipe-intro{padding:30px 16px}.recipe-grid{grid-template-columns:1fr;gap:16px}.recipe-card-image{aspect-ratio:16/10}.recipe-card-body{padding:16px}.recipe-filters{gap:6px}.recipe-filters button{padding:7px 12px;font-size:.9rem}.recipe-controls{padding:14px}.recipe-detail h1{font-size:2rem}}
 @media print{.recipe-nav,.recipe-back,.recipe-controls,.recipe-footer{display:none}.recipe-site{background:white!important;color:black!important}.recipe-shell{max-width:none;padding:0}.recipe-content{font-size:11pt}.recipe-hero-photo{max-height:180px}}
+
+/* Cooking mode — uses the same palette in both themes. */
+.recipe-cooking{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.recipe-controls .recipe-wake-toggle{display:flex;width:100%;align-items:center;text-align:left;gap:12px;padding:12px 14px;min-height:64px;background:var(--bg);border:1px solid var(--line);border-radius:14px;color:var(--ink)}
+.recipe-controls .recipe-wake-toggle[data-active="true"]{background:var(--soft);border-color:var(--accent)}
+.recipe-wake-icon{display:grid;place-items:center;flex:0 0 34px;font-size:1.55rem;color:var(--accent)}
+.recipe-wake-copy{display:flex;flex:1;min-width:0;flex-direction:column;line-height:1.4;gap:3px}
+.recipe-wake-copy>span,.recipe-wake-status{font-size:.84rem;color:var(--muted)}
+.recipe-wake-track{position:relative;flex:0 0 46px;height:26px;border-radius:20px;background:var(--line);border:1px solid var(--muted)}
+.recipe-wake-track::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--surface);border:1px solid var(--muted);transition:transform .15s ease}
+.recipe-wake-toggle[aria-checked="true"] .recipe-wake-track{background:var(--accent);border-color:var(--accent)}
+.recipe-wake-toggle[aria-checked="true"] .recipe-wake-track::after{transform:translateX(20px);background:var(--accent-ink);border-color:transparent}
+.recipe-wake-toggle:disabled{cursor:not-allowed;opacity:.7}
+.recipe-wake-status{margin:8px 0 0}
+@media(prefers-reduced-motion:reduce){.recipe-wake-track::after{transition:none}}

@@ -32,7 +32,16 @@
       {% else %}
       <p class="recipe-portion-note">Przelicznik będzie dostępny po uzupełnieniu liczby porcji w przepisie.</p>
       {% endif %}
+      <div class="recipe-cooking" id="recipe-cooking" hidden>
+        <button type="button" class="recipe-wake-toggle" id="recipe-wake-toggle" role="switch" aria-checked="false" aria-labelledby="recipe-wake-label" aria-describedby="recipe-wake-status" disabled>
+          <span class="recipe-wake-icon" aria-hidden="true">☀</span>
+          <span class="recipe-wake-copy"><strong id="recipe-wake-label">Tryb gotowania</strong><span>Nie wygaszaj ekranu podczas gotowania</span></span>
+          <span class="recipe-wake-track" aria-hidden="true"></span>
+        </button>
+        <p id="recipe-wake-status" class="recipe-wake-status" role="status" aria-live="polite">Tryb wyłączony.</p>
+      </div>
     </section>
+    <script defer src="/scripts/recipe-wake-lock.js"></script>
     <article id="recipe-content" class="recipe-content cm-s-obsidian">{{ content | hideDataview | taggify | link | safe }}</article>
   </main>
   <footer class="recipe-footer">Nasze przepisy · Domowa książka kucharska</footer>
