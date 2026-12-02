@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pl">
+{% set r = recipeCatalog.byPath[page.filePathStem] %}
+<head>
+  <title>{{ (r.title or page.fileSlug) | escape }} – Nasze przepisy</title>
+  {% include "components/recipe-head.njk" %}
+</head>
+<body class="recipe-site">
+  {% include "components/recipe-nav.njk" %}
+  <main class="recipe-shell recipe-detail">
+    <a class="recipe-back" href="/">← Wszystkie przepisy</a>
+    <header class="recipe-detail-header">
+      {% if r.category %}<span class="recipe-eyebrow">{{ r.category | escape }}</span>{% endif %}
+      <h1>{{ (r.title or page.fileSlug) | escape }}</h1>
+      <div class="recipe-detail-meta">
+        {% if r.time %}<span>◷ {{ r.time | escape }}</span>{% endif %}
+        {% if r.servings %}<span>{{ r.servings }} porcje</span>{% endif %}
+        {% if r.difficulty %}<span>{{ r.difficulty | escape }}</span>{% endif %}
+      </div>
+      {% if r.cover %}<img class="recipe-hero-photo" src="{{ r.cover | escape }}" alt="{{ r.title | escape }}" decoding="async">{% endif %}
+    </header>
+    <section class="recipe-controls" aria-label="Ustawienia gotowania">
+      {% if r.servings %}
+      <div class="recipe-portion-controls">
+        <label for="recipe-servings">Liczba porcji</label>
+        <button type="button" id="recipe-minus" aria-label="Zmniejsz liczbę porcji">−</button>
+        <input id="recipe-servings" type="number" min="1" max="100" step="1" value="{{ r.servings }}" data-original="{{ r.servings }}">
+        <button type="button" id="recipe-plus" aria-label="Zwiększ liczbę porcji">+</button>
+        <button type="button" id="recipe-portion-reset">Reset</button>
+      </div>
+      <p class="recipe-portion-note">Przeliczane są rozpoznane ilości na liście składników. Czasy, temperatury i ilości w instrukcji pozostają bez zmian. Niektóre składniki wymagają ręcznej korekty.</p>
+      {% else %}
+      <p class="recipe-portion-note">Przelicznik będzie dostępny po uzupełnieniu liczby porcji w przepisie.</p>
+      {% endif %}
+    </section>
+    <article id="recipe-content" class="recipe-content cm-s-obsidian">{{ content | hideDataview | taggify | link | safe }}</article>
+  </main>
+  <footer class="recipe-footer">Nasze przepisy · Domowa książka kucharska</footer>
+</body>
+</html>
