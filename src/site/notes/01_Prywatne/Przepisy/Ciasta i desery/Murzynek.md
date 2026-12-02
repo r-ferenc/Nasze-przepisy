@@ -3,6 +3,8 @@
 ---
 
 
+![murzynek.webp](/img/user/_Za%C5%82%C4%85czniki/murzynek.webp)
+
 > [!INFO] Podstawowe informacje
 > **Czas:** 40 min
 >  **Źródło:** Przepis od mamy
