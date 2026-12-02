@@ -20,7 +20,7 @@ function localImage(value) {
   } catch { return ""; }
 }
 function field(body, name) {
-  const match = body.match(new RegExp("\\*\\*"+name+":\\*\\*\\s*([^\\r\\n]+)","i"));
+  const match = body.match(new RegExp("\\*\\*"+name+":\\*\\*[ \\t]*([^\\r\\n]+)","i"));
   return match ? match[1].trim() : "";
 }
 module.exports = function() {
@@ -36,7 +36,7 @@ module.exports = function() {
     if(typeof url !== "string" || !/^\/[a-zA-Z0-9_/-]+\/$/.test(url) || url.includes("//")) continue;
     const props = data["dg-note-properties"] || {};
     const title = path.basename(file,".md");
-    const ingredients = content.match(/^#{1,6}[^\n]*Składniki[^\n]*\n([\s\S]*?)(?=^#{1,6} |$)/im)?.[1] || "";
+    const ingredients = content.match(/^#{1,6}[^\n]*Składniki[^\n]*\n([\s\S]*?)(?=^#{1,6} |(?![\s\S]))/im)?.[1] || "";
     const images = Array.from(content.matchAll(/!\[[^\]\n]*\]\((\/img\/user\/[^)\s]+)\)/g),m=>localImage(m[1])).filter(Boolean);
     const cover = localImage(props.zdjecie || data.zdjecie) || images[0] || "";
     const rawServings = props.porcje ?? data.porcje ?? field(content,"Porcje").match(/^\d+/)?.[0];
