@@ -12,8 +12,6 @@
 ## 🛒 Składniki
 
 **Ciasto**
-* 220 g herbatników
-*  220 g herbatników
 
 * 1,5 szklanki mleka
 * 1 szklana mąki
