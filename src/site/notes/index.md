@@ -11,6 +11,10 @@ Witaj na naszej stornie z przepisami!
 * [[01_Prywatne/Przepisy/Śniadania i Kolacje/Placuszki z groszkiem\|Placuszki z groszkiem]]
 * [[01_Prywatne/Przepisy/Śniadania i Kolacje/Naleśniki z piekarnika\|Naleśniki z piekarnika]]
 
+### Obiady
+
+- [[01_Prywatne/Przepisy/Obiady/Kurczak w sosie miodowo-musztardowym\|Kurczak w sosie miodowo-musztardowym]]
+
 ### Ciasta i desery
 
 - [[01_Prywatne/Przepisy/Ciasta i desery/Murzynek\|Murzynek]]
