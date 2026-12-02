@@ -30,8 +30,3 @@
 3. Na tę samą patelnię dodaj mięso mielone. Rozdziel je łopatką na drobne kawałki, dopraw solą i pieprzem, smaż do pełnego ugotowania.
 4. Ugotuj łazanki zgodnie z instrukcją producenta i odcedź.
 5. Wyjmij liście laurowe z kapusty. Wymieszaj makaron, kapustę oraz mięso z cebulą i pieczarkami. Dopraw do smaku solą, pieprzem i przyprawą Kucharek.
-
-## 📝 Notatki / Uwagi
-
-- Wersja zmodyfikowana na życzenie użytkownika: dodano 150 g pieczarek smażonych razem z cebulą.
-- Przepis bazowy przewiduje 3–4 porcje i 30 minut przygotowania; czas wersji z pieczarkami może być nieco dłuższy.
