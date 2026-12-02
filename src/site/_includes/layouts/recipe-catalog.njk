@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <title>Nasze przepisy – domowa książka kucharska</title>
+  <meta name="description" content="Domowa książka kucharska. Znajdź przepis po nazwie, składniku lub kategorii.">
+  {% include "components/recipe-head.njk" %}
+</head>
+<body class="recipe-site">
+  {% include "components/recipe-nav.njk" %}
+  <main class="recipe-shell">
+    <section class="recipe-intro">
+      <span class="recipe-eyebrow">DOMOWA KSIĄŻKA KUCHARSKA</span>
+      <h1>Co dziś gotujemy?</h1>
+      <p>Ulubione smaki i nowe inspiracje. Wszystkie nasze przepisy w jednym miejscu.</p>
+      <div class="recipe-search">
+        <label for="recipe-search">Znajdź przepis</label>
+        <input id="recipe-search" type="search" placeholder="Np. kurczak, jajka, ciasto…" autocomplete="off">
+      </div>
+    </section>
+    <nav class="recipe-filters" aria-label="Kategorie przepisów">
+      <button type="button" data-category="" aria-pressed="true">Wszystkie</button>
+      {% for category in recipeCatalog.categories %}
+      <button type="button" data-category="{{ category | escape }}" aria-pressed="false">{{ category | escape }}</button>
+      {% endfor %}
+    </nav>
+    <div class="recipe-section-head"><h2>Przepisy</h2><p id="recipe-count" aria-live="polite">{{ recipeCatalog.recipes.length }} przepisów</p></div>
+    <section id="recipe-grid" class="recipe-grid" aria-label="Lista przepisów">
+      {% for r in recipeCatalog.recipes %}
+      <article class="recipe-card" data-category="{{ r.category | escape }}" data-search="{{ r.search | escape }}">
+        <a href="{{ r.url | escape }}">
+          {% if r.cover %}
+          <img class="recipe-card-image" src="{{ r.cover | escape }}" alt="" loading="lazy" decoding="async" width="400" height="300">
+          {% else %}
+          <div class="recipe-card-image recipe-placeholder"><span aria-hidden="true">♨</span><small>Zdjęcie wkrótce</small></div>
+          {% endif %}
+          <div class="recipe-card-body">
+            <span class="recipe-category">{{ r.category | escape }}</span>
+            <h3>{{ r.title | escape }}</h3>
+            <div class="recipe-meta">
+              {% if r.time %}<span>◷ {{ r.time | escape }}</span>{% endif %}
+              {% if r.servings %}<span>{{ r.servings }} porcje</span>{% endif %}
+            </div>
+          </div>
+        </a>
+      </article>
+      {% endfor %}
+    </section>
+    <div id="recipe-empty" class="recipe-empty" hidden><h2>Nie znaleziono przepisów</h2><p>Spróbuj wpisać inną nazwę lub składnik.</p><button id="recipe-reset" type="button">Wyczyść filtry</button></div>
+    <noscript><p>Włącz JavaScript, aby korzystać z wyszukiwarki i filtrów. Wszystkie przepisy pozostają dostępne.</p></noscript>
+    <a class="recipe-ideas" href="/do_sprawdzenia/">Pomysły do sprawdzenia →</a>
+  </main>
+  <footer class="recipe-footer">Nasze przepisy · Domowa książka kucharska</footer>
+</body>
+</html>
