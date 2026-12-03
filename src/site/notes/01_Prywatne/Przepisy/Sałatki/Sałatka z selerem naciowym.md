@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-permalink":"salatka-z-selerem-naciowym","permalink":"/salatka-z-selerem-naciowym/","dg-note-properties":{"kategoria":"Sałatki","porcje":1,"czas_przygotowania":null,"trudnosc":null,"status":"przetestowany","zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","salatka","seler","szynka","jajka","ananas","kukurydza"]}}
+{"dg-publish":true,"dg-permalink":"salatka-z-selerem-naciowym","permalink":"/salatka-z-selerem-naciowym/","dg-note-properties":{"kategoria":"Sałatki","porcje":1,"czas_przygotowania":null,"trudnosc":null,"zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","salatka","seler","szynka","jajka","ananas","kukurydza"]}}
 ---
 
 > [!INFO] Podstawowe informacje
@@ -7,7 +7,6 @@
 > **Porcje:** 1
 > **Trudność:** 
 > **Kategoria:** Sałatki
-> **Status:** Przetestowany
 > **Źródło:** Odręczny przepis z zeszytu
 
 ## 🛒 Składniki

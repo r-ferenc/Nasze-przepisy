@@ -48,7 +48,6 @@ module.exports = function() {
       time: typeof time === "number" && time > 0 ? time + " min" : field(content,"Czas"),
       servings: Number.isInteger(servings) && servings > 0 && servings <= 100 ? servings : null,
       difficulty: props.trudnosc || data.trudnosc || field(content,"Trudność"),
-      status: props.status || data.status || field(content,"Status"),
       search: [title,category,tags,ingredients].join(" "),
       filePath: "/notes/01_Prywatne/Przepisy/" + rel.slice(0,-3)
     });

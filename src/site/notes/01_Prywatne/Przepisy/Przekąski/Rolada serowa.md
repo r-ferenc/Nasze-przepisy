@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-permalink":"rolada-serowa","permalink":"/rolada-serowa/","dg-note-properties":{"kategoria":"Przekąski","porcje":1,"czas_przygotowania":null,"trudnosc":null,"status":"do_przetestowania","zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","przekaska","ser","kurczak","pieczarki","jajka","swieta"]}}
+{"dg-publish":true,"dg-permalink":"rolada-serowa","permalink":"/rolada-serowa/","dg-note-properties":{"kategoria":"Przekąski","porcje":1,"czas_przygotowania":null,"trudnosc":null,"zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","przekaska","ser","kurczak","pieczarki","jajka","swieta"]}}
 ---
 
 ![rolada-serowa.webp](/img/user/_Za%C5%82%C4%85czniki/rolada-serowa.webp)
@@ -9,7 +9,6 @@
 > **Porcje:** 1 rolada (duża blacha z piekarnika)
 > **Trudność:** 
 > **Kategoria:** Przekąski
-> **Status:** Do przetestowania
 > **Źródło:** Odręczny przepis z zeszytu
 
 ## 🛒 Składniki

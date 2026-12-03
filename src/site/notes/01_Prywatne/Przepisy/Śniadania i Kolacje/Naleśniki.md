@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-permalink":"nalesniki-klasyczne","permalink":"/nalesniki-klasyczne/","tags":["przepis","sniadanie","kolacja","nalesniki","jajka","na_dwa_dni"],"dg-note-properties":{"kategoria":"Śniadania i Kolacje","porcje":4,"czas_przygotowania":null,"trudnosc":null,"status":"do_przetestowania","zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","sniadanie","kolacja","nalesniki","jajka","na_dwa_dni"]}}
+{"dg-publish":true,"dg-permalink":"nalesniki-klasyczne","permalink":"/nalesniki-klasyczne/","tags":["przepis","sniadanie","kolacja","nalesniki","jajka","na_dwa_dni"],"dg-note-properties":{"kategoria":"Śniadania i Kolacje","porcje":4,"czas_przygotowania":null,"trudnosc":null,"zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","sniadanie","kolacja","nalesniki","jajka","na_dwa_dni"]}}
 ---
 
 ![nalesniki.jpg](/img/user/_Za%C5%82%C4%85czniki/nalesniki.jpg)
@@ -8,7 +8,6 @@
 > **Porcje:** 4 (dla 2 osób na 2–3 dni, przyjęto dolną granicę do przelicznika)
 > **Trudność:** 
 > **Kategoria:** Śniadania i Kolacje
-> **Status:** Do przetestowania
 > **Źródło:** Odręczny przepis z zeszytu
 
 ## 🛒 Składniki
