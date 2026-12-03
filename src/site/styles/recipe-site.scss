@@ -65,7 +65,9 @@ body.recipe-site{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 s
 .recipe-content ol li{padding-left:5px;margin-bottom:14px}
 .recipe-content ul{padding-left:22px}
 .recipe-content li{margin:7px 0}
-.recipe-content li.recipe-ingredient{list-style:none;margin-left:-22px}
+.recipe-content li.recipe-ingredient{display:block;list-style:none;margin-left:-22px}
+.recipe-content li.recipe-ingredient::marker{content:none}
+.recipe-content li.recipe-ingredient::before{content:none}
 .recipe-ingredient label{display:flex;align-items:flex-start;gap:12px;padding:10px 12px;background:var(--surface);border-radius:10px;min-height:44px;cursor:pointer}
 .recipe-ingredient input{width:20px;height:20px;flex-shrink:0;margin:3px 0 0;accent-color:var(--accent)}
 .recipe-ingredient.is-checked span{text-decoration:line-through;color:var(--muted)}
