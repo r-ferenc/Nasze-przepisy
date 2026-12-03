@@ -1,7 +1,8 @@
 ---
-{"dg-publish":true,"dg-permalink":"lazanki-z-miesem-mielonym","permalink":"/lazanki-z-miesem-mielonym/","dg-note-properties":{"kategoria":"Obiady","porcje":4,"czas_przygotowania":30,"trudnosc":null,"zrodlo":"https://www.doradcasmaku.pl/przepis-lazanki-z-miesem-mielonym-405231","ulubione":false,"tags":["przepis","obiad","makaron","mieso_mielone","wieprzowina","kapusta_kiszona","pieczarki"]}}
+{"dg-publish":true,"dg-permalink":"lazanki-z-miesem-mielonym","permalink":"/lazanki-z-miesem-mielonym/","tags":["przepis","obiad","makaron","mieso_mielone","wieprzowina","kapusta_kiszona","pieczarki"],"dg-note-properties":{"kategoria":"Obiady","porcje":4,"czas_przygotowania":30,"trudnosc":null,"zrodlo":"https://www.doradcasmaku.pl/przepis-lazanki-z-miesem-mielonym-405231","ulubione":false,"tags":["przepis","obiad","makaron","mieso_mielone","wieprzowina","kapusta_kiszona","pieczarki"]}}
 ---
 
+![lazanki.jpg](/img/user/_Za%C5%82%C4%85czniki/lazanki.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** około 30 minut (według przepisu bazowego)
 > **Porcje:** 4 (w źródle 3–4)
