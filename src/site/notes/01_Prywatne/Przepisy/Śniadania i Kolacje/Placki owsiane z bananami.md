@@ -1,7 +1,8 @@
 ---
-{"dg-publish":true,"dg-permalink":"placki-owsiane-z-bananami","permalink":"/placki-owsiane-z-bananami/","dg-note-properties":{"kategoria":"Śniadania i Kolacje","porcje":1,"czas_przygotowania":null,"trudnosc":null,"status":"do_przetestowania","zrodlo":"Odręczny przepis z zeszytu (dopisek: WP FITNES)","ulubione":false,"tags":["przepis","sniadanie","banany","platki_owsiane","jajka","wegetarianskie"]}}
+{"dg-publish":true,"dg-permalink":"placki-owsiane-z-bananami","permalink":"/placki-owsiane-z-bananami/","tags":["przepis","sniadanie","banany","platki_owsiane","jajka","wegetarianskie"],"dg-note-properties":{"kategoria":"Śniadania i Kolacje","porcje":1,"czas_przygotowania":null,"trudnosc":null,"status":"do_przetestowania","zrodlo":"Odręczny przepis z zeszytu (dopisek: WP FITNES)","ulubione":false,"tags":["przepis","sniadanie","banany","platki_owsiane","jajka","wegetarianskie"]}}
 ---
 
+![plackibananowe.jpg](/img/user/_Za%C5%82%C4%85czniki/plackibananowe.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** 
 > **Porcje:** 1
