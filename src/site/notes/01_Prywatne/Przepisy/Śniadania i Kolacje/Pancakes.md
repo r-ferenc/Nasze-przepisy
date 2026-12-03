@@ -2,6 +2,7 @@
 {"dg-publish":true,"dg-permalink":"pancakes","permalink":"/pancakes/","tags":["przepis","sniadanie","placki","jajka","mleko","wegetarianskie"],"dg-note-properties":{"kategoria":"Śniadania i Kolacje","porcje":1,"czas_przygotowania":null,"trudnosc":null,"zrodlo":"https://www.kwestiasmaku.com/dania_dla_dwojga/pancakes/pancakes.html","ulubione":false,"tags":["przepis","sniadanie","placki","jajka","mleko","wegetarianskie"]}}
 ---
 
+![pankejki.jpg](/img/user/_Za%C5%82%C4%85czniki/pankejki.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** 
 > **Porcje:** 1 partia (ok. 8–10 sztuk według źródła)
