@@ -8,6 +8,7 @@ module.exports = {
     layout: (data) => {
       const input = (data.page?.inputPath || "").replaceAll("\\", "/");
       if (input.endsWith("/notes/index.md")) return "layouts/recipe-catalog.njk";
+      if (data.permalink === "/do_sprawdzenia/") return "layouts/recipe-ideas.njk";
       if (input.includes("/notes/01_Prywatne/Przepisy/") && !input.includes("/Przepisy do sprawdzenia/")) return "layouts/recipe-detail.njk";
       if (data.tags.indexOf("gardenEntry") != -1) {
         return "layouts/index.njk";

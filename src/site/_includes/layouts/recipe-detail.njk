@@ -44,6 +44,6 @@
     <script defer src="/scripts/recipe-wake-lock.js"></script>
     <article id="recipe-content" class="recipe-content cm-s-obsidian">{{ content | hideDataview | taggify | link | safe }}</article>
   </main>
-  <footer class="recipe-footer">Nasze przepisy · Domowa książka kucharska</footer>
+  {% include "components/recipe-footer.njk" %}
 </body>
 </html>

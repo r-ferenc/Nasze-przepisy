@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <title>Przepisy do sprawdzenia – Nasze przepisy</title>
+  {% include "components/recipe-head.njk" %}
+</head>
+<body class="recipe-site">
+  {% include "components/recipe-nav.njk" %}
+  <main class="recipe-shell recipe-detail">
+    <a class="recipe-back" href="/">← Wszystkie przepisy</a>
+    <h1>Przepisy do sprawdzenia</h1>
+    <div class="recipe-ideas">{{ content | hideDataview | taggify | link | safe }}</div>
+  </main>
+  {% include "components/recipe-footer.njk" %}
+</body>
+</html>
