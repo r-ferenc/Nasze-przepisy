@@ -2,6 +2,7 @@
 {"dg-publish":true,"dg-permalink":"gofry","permalink":"/gofry/","tags":["przepis","sniadanie","kolacja","gofry","jajka","mleko","wegetarianskie"],"dg-note-properties":{"kategoria":"Śniadania i Kolacje","porcje":12,"czas_przygotowania":44,"trudnosc":null,"zrodlo":"https://aniagotuje.pl/przepis/gofry","ulubione":false,"tags":["przepis","sniadanie","kolacja","gofry","jajka","mleko","wegetarianskie"]}}
 ---
 
+![gofry.jpg](/img/user/_Za%C5%82%C4%85czniki/gofry.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** 44 minuty (20 minut przygotowania + 24 minuty pieczenia)
 > **Porcje:** 12 gofrów
