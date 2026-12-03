@@ -1,7 +1,8 @@
 ---
-{"dg-publish":true,"dg-permalink":"ciasto-na-pizze","permalink":"/ciasto-na-pizze/","dg-note-properties":{"kategoria":"Sosy i dodatki","porcje":1,"czas_przygotowania":null,"trudnosc":null,"status":"do_przetestowania","zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","dodatek","pizza","drozdze","ciasto_drozdzowe"]}}
+{"dg-publish":true,"dg-permalink":"ciasto-na-pizze","permalink":"/ciasto-na-pizze/","tags":["przepis","dodatek","pizza","drozdze","ciasto_drozdzowe"],"dg-note-properties":{"kategoria":"Sosy i dodatki","porcje":1,"czas_przygotowania":null,"trudnosc":null,"status":"do_przetestowania","zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","dodatek","pizza","drozdze","ciasto_drozdzowe"]}}
 ---
 
+![ciasto_pizza.jpg](/img/user/_Za%C5%82%C4%85czniki/ciasto_pizza.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** 
 > **Porcje:** 1 (duża blacha, cienkie ciasto)
