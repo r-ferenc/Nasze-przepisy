@@ -2,6 +2,7 @@
 {"dg-publish":true,"dg-permalink":"kakaowy-omlet-z-jogurtem-owocowym","permalink":"/kakaowy-omlet-z-jogurtem-owocowym/","tags":["przepis","sniadanie","omlet","jajka","kakao","skyr","wegetarianskie"],"dg-note-properties":{"kategoria":"Śniadania i Kolacje","porcje":2,"czas_przygotowania":null,"trudnosc":null,"zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","sniadanie","omlet","jajka","kakao","skyr","wegetarianskie"]}}
 ---
 
+![omlet_kakaowy.jpg](/img/user/_Za%C5%82%C4%85czniki/omlet_kakaowy.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** 
 > **Porcje:** 2 omlety
