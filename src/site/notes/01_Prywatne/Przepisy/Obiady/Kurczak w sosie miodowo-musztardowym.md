@@ -1,9 +1,8 @@
 ---
-{"dg-publish":true,"dg-permalink":"kurczak-w-sosie-miodowo-musztardowym","permalink":"/kurczak-w-sosie-miodowo-musztardowym/","dg-note-properties":{}}
+{"dg-publish":true,"dg-permalink":"kurczak-w-sosie-miodowo-musztardowym","permalink":"/kurczak-w-sosie-miodowo-musztardowym/","tags":["przepis","obiad","kurczak","na_dwa_dni"],"dg-note-properties":{"kategoria":"Obiady","porcje":4,"czas_przygotowania":35,"trudnosc":"łatwy","status":"do_przetestowania","zrodlo":"ChatGPT","ulubione":false,"tags":["przepis","obiad","kurczak","na_dwa_dni"]}}
 ---
 
-
-
+![kurczak_miodowomusztardowy.jpg](/img/user/_Za%C5%82%C4%85czniki/kurczak_miodowomusztardowy.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** około 35 minut
 > **Porcje:** 4 (dla dwóch osób na dwa dni)
