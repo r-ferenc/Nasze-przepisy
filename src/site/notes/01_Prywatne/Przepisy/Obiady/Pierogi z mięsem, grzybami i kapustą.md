@@ -2,6 +2,7 @@
 {"dg-publish":true,"dg-permalink":"pierogi-z-miesem-grzybami-i-kapusta","permalink":"/pierogi-z-miesem-grzybami-i-kapusta/","tags":["przepis","obiad","pierogi","mieso_mielone","wieprzowina","grzyby","kapusta_kiszona","swieta"],"dg-note-properties":{"kategoria":"Obiady","porcje":60,"czas_przygotowania":null,"trudnosc":null,"zrodlo":"Odręczny przepis z zeszytu","ulubione":false,"tags":["przepis","obiad","pierogi","mieso_mielone","wieprzowina","grzyby","kapusta_kiszona","swieta"]}}
 ---
 
+![pierogi.jpg](/img/user/_Za%C5%82%C4%85czniki/pierogi.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** 
 > **Porcje:** około 60 pierogów
