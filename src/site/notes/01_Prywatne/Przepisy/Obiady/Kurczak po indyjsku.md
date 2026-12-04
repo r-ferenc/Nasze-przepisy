@@ -54,7 +54,7 @@
 4. Na oliwie lekko podsmaż posiekany czosnek, chili i imbir. Jeśli przygotowujesz kurczaka bez panierki, dodaj teraz pokrojone mięso i usmaż je.
 5. Dodaj cebulę pokrojoną w piórka. Smaż przez 1–2 minuty, aby cebula pozostała chrupiąca.
 6. Wsyp słodką paprykę, curry i cynamon. Podsmaż wszystko przez chwilę.
-7. Dodaj miód i słodko-pikantny sos chili (proponowany moment dodania, nieokreślony w zeszycie). Podlej wodą, aby rozrzedzić sos. Dopraw solą i pieprzem, a następnie zagotuj.
+7. Dodaj miód i słodko-pikantny sos chili. Podlej wodą, aby rozrzedzić sos. Dopraw solą i pieprzem, a następnie zagotuj.
 8. Jeśli przygotowujesz wersję w panierce, dodaj usmażonego kurczaka do sosu. Podawaj z ryżem lub frytkami.
 
 ## 📝 Notatki / Uwagi
