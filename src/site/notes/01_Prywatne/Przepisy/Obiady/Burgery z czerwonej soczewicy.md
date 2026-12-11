@@ -2,6 +2,7 @@
 {"dg-publish":true,"dg-permalink":"burgery-z-czerwonej-soczewicy","permalink":"/burgery-z-czerwonej-soczewicy/","tags":["przepis","obiad","burgery","soczewica","platki_owsiane","wegetarianskie"],"dg-note-properties":{"kategoria":"Obiady","porcje":5,"czas_przygotowania":null,"trudnosc":null,"zrodlo":"Odręczny przepis z zeszytu (PrzepisyJoli.com)","ulubione":false,"tags":["przepis","obiad","burgery","soczewica","platki_owsiane","wegetarianskie"]}}
 ---
 
+![burgery-z-soczewicy.jpg](/img/user/_Za%C5%82%C4%85czniki/burgery-z-soczewicy.jpg)
 > [!INFO] Podstawowe informacje
 > **Czas:** 
 > **Porcje:** 5 dużych burgerów
