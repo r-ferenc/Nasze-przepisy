@@ -43,7 +43,10 @@
   const heading = [...article.querySelectorAll("h1,h2,h3,h4")].find(h=>norm(h.textContent).includes("skladniki"));
   const items = [];
   if(heading){
-    for(let n=heading.nextElementSibling;n && !/^H[1-6]$/.test(n.tagName);n=n.nextElementSibling){
+    const level = Number(heading.tagName.slice(1));
+    for(let n=heading.nextElementSibling;n;n=n.nextElementSibling){
+      // Subheadings group ingredients; only a sibling or higher heading ends the section.
+      if(/^H[1-6]$/.test(n.tagName) && Number(n.tagName.slice(1)) <= level) break;
       if(n.tagName !== "UL") continue;
       for(const li of n.children){
         if(li.tagName !== "LI" || li.querySelector("ul,ol")) continue;
